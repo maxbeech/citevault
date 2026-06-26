@@ -67,6 +67,14 @@ export function ensurePeriod(text: string): string {
   return /[.!?]$/.test(t) ? t : t + ".";
 }
 
+/** Wrap a title in curly quotes with terminal punctuation INSIDE the quote
+ *  (MLA/Chicago convention), e.g. &ldquo;Title.&rdquo; */
+export function quoteTitle(title: string, punct = "."): string {
+  const t = escapeHtml(title.trim());
+  const inner = /[.!?]$/.test(t) ? t : t + punct;
+  return `&ldquo;${inner}&rdquo;`;
+}
+
 export function accessedHuman(iso?: string): string | undefined {
   if (!iso) return undefined;
   const d = new Date(iso + "T00:00:00Z");

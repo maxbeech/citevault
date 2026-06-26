@@ -5,6 +5,7 @@ import {
   italic,
   escapeHtml,
   ensurePeriod,
+  quoteTitle,
   monthName,
   accessedHuman,
 } from "../helpers";
@@ -47,7 +48,7 @@ export function chicago(d: CitationData): string {
   }
 
   if (d.sourceType === "journal") {
-    parts.push(ensurePeriod(`&ldquo;${escapeHtml(d.title)}&rdquo;`));
+    parts.push(quoteTitle(d.title));
     let src = "";
     if (d.containerTitle) src += italic(d.containerTitle);
     if (d.volume) src += ` ${escapeHtml(d.volume)}`;
@@ -61,7 +62,7 @@ export function chicago(d: CitationData): string {
   }
 
   // website / newspaper / video / report
-  parts.push(ensurePeriod(`&ldquo;${escapeHtml(d.title)}&rdquo;`));
+  parts.push(quoteTitle(d.title));
   if (d.containerTitle) parts.push(ensurePeriod(italic(d.containerTitle)));
   const fd = fullDate(d);
   if (fd) parts.push(ensurePeriod(fd));

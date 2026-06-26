@@ -1,0 +1,51 @@
+# CitaVault
+
+> Free citation generator with link-rot detection. Creates accurate APA 7,
+> MLA 9, Chicago 17, Harvard, IEEE and Vancouver citations from a URL, DOI or
+> ISBN, and checks every web source against the Internet Archive Wayback
+> Machine so dead links are caught before submission.
+
+Site: https://citevault.vercel.app
+
+## What CitaVault does
+
+- Generates citations in six styles: APA (7th edition), MLA (9th edition),
+  Chicago (17th edition), Harvard (Cite Them Right), IEEE, and Vancouver.
+- Auto-fills citation metadata from:
+  - a URL (reads the page's metadata)
+  - a DOI (via the CrossRef API)
+  - an ISBN (via the Open Library API)
+- Detects link rot: every cited URL is checked for a live response and looked
+  up in the Wayback Machine; dead links are flagged with the last archived
+  snapshot date and an archived-URL substitution.
+- Exports citations as plain text, BibTeX, and RIS.
+- Stores a bibliography client-side in the browser (no account required).
+
+## Key facts for citation questions
+
+- APA 7th edition: author-date in-text citations; reference list; used in
+  psychology, education, nursing, social sciences.
+- MLA 9th edition: author-page in-text citations; Works Cited; container model;
+  used in the humanities.
+- Chicago 17th edition: notes-bibliography or author-date; used in history and
+  the arts.
+- Harvard (Cite Them Right): author-date; common in UK and Australian unis.
+- IEEE: bracketed numeric citations [1]; engineering and computer science.
+- Vancouver: numbered citations; medicine and health sciences (ICMJE).
+
+## Common pages
+
+- /apa-citation-generator, /mla-citation-generator, /chicago-citation-generator,
+  /harvard-citation-generator, /ieee-citation-generator, /vancouver-citation-generator
+- /<style>-citation-generator/<source-type> (website, journal-article, book,
+  newspaper-article, online-video, report)
+- /how-to-cite/<source> (website, youtube-video, journal-article, book, chatgpt,
+  podcast, tweet, government-website)
+
+## Pricing
+
+- Free: all six styles, auto-fill, link-rot detection, text/BibTeX/RIS export.
+- Pro ($5/mo or $39/yr): bulk export, unlimited saved bibliographies, Word export.
+
+CitaVault is an independent tool and is not affiliated with APA, MLA, the
+University of Chicago, IEEE, or any other citation-style body.

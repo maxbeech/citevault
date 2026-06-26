@@ -5,6 +5,7 @@ import {
   italic,
   escapeHtml,
   ensurePeriod,
+  quoteTitle,
   shortMonth,
   accessedHuman,
 } from "../helpers";
@@ -40,7 +41,7 @@ export function mla(d: CitationData): string {
   }
 
   if (d.sourceType === "journal") {
-    parts.push(ensurePeriod(`&ldquo;${escapeHtml(d.title)}&rdquo;`));
+    parts.push(quoteTitle(d.title));
     let src = "";
     if (d.containerTitle) src += italic(d.containerTitle);
     if (d.volume) src += `, vol. ${escapeHtml(d.volume)}`;
@@ -54,7 +55,7 @@ export function mla(d: CitationData): string {
   }
 
   // website / newspaper / video / report
-  parts.push(ensurePeriod(`&ldquo;${escapeHtml(d.title)}&rdquo;`));
+  parts.push(quoteTitle(d.title));
   if (d.containerTitle) parts.push(ensurePeriod(italic(d.containerTitle)));
   if (d.publisher && d.publisher !== d.containerTitle)
     parts.push(ensurePeriod(escapeHtml(d.publisher)));
