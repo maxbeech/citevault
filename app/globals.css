@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-ink antialiased;
+}
+
+.prose-cite p {
+  @apply mb-4 leading-relaxed text-slate-700;
+}
+.prose-cite h2 {
+  @apply mt-10 mb-3 text-2xl font-semibold text-ink;
+}
+.prose-cite h3 {
+  @apply mt-6 mb-2 text-lg font-semibold text-ink;
+}
+.prose-cite ul {
+  @apply mb-4 list-disc space-y-1 pl-6 text-slate-700;
+}
+.prose-cite a {
+  @apply text-brand-600 underline underline-offset-2 hover:text-brand-700;
+}
